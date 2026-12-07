@@ -1,0 +1,17 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Power BI temporary/backup files
+*.tmp
+*.bak
+
+# Local database backups
+*.dump
+*.backup
+
+# Secrets and local config
+.env
+*.env

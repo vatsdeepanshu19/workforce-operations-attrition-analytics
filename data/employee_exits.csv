@@ -1,0 +1,65 @@
+employee_id,exit_date,exit_type,exit_reason
+E0012,2025-06-20,Personal Reasons,Compensation
+E0030,2025-12-15,Personal Reasons,Compensation
+E0043,2025-10-16,Personal Reasons,Workload
+E0048,2025-06-23,Personal Reasons,Relocation
+E0050,2025-04-22,Personal Reasons,Personal
+E0059,2025-02-09,Resignation,Relocation
+E0073,2025-12-05,Termination,Personal
+E0081,2025-01-26,Personal Reasons,Career Growth
+E0082,2025-06-21,Resignation,Compensation
+E0099,2025-04-07,Termination,Career Growth
+E0105,2025-11-16,Personal Reasons,Personal
+E0116,2025-03-11,Resignation,Compensation
+E0122,2025-07-14,Resignation,Workload
+E0129,2025-06-15,Personal Reasons,Career Growth
+E0145,2025-04-18,Termination,Compensation
+E0165,2025-05-12,Resignation,Workload
+E0193,2025-05-21,Resignation,Compensation
+E0213,2025-12-03,Personal Reasons,Workload
+E0225,2025-08-26,Termination,Career Growth
+E0226,2025-11-26,Termination,Career Growth
+E0227,2025-03-15,Termination,Career Growth
+E0241,2025-11-10,Personal Reasons,Compensation
+E0246,2025-10-08,Personal Reasons,Workload
+E0247,2025-12-11,Resignation,Workload
+E0251,2025-02-04,Termination,Personal
+E0253,2025-03-21,Personal Reasons,Compensation
+E0254,2025-10-01,Personal Reasons,Compensation
+E0269,2025-05-21,Resignation,Compensation
+E0282,2025-04-16,Termination,Career Growth
+E0287,2025-06-11,Resignation,Workload
+E0295,2025-02-01,Termination,Compensation
+E0296,2025-01-26,Termination,Relocation
+E0305,2025-02-17,Resignation,Compensation
+E0311,2025-12-14,Personal Reasons,Compensation
+E0312,2025-02-14,Resignation,Workload
+E0314,2025-11-24,Personal Reasons,Compensation
+E0329,2025-07-09,Personal Reasons,Career Growth
+E0335,2025-10-06,Termination,Compensation
+E0337,2025-10-22,Personal Reasons,Career Growth
+E0340,2025-01-08,Resignation,Workload
+E0343,2025-01-18,Personal Reasons,Workload
+E0350,2025-11-02,Resignation,Compensation
+E0354,2025-08-10,Termination,Personal
+E0371,2025-09-12,Personal Reasons,Career Growth
+E0373,2025-11-13,Personal Reasons,Personal
+E0374,2025-09-08,Termination,Workload
+E0379,2025-04-17,Termination,Personal
+E0387,2025-11-05,Resignation,Personal
+E0399,2025-03-15,Termination,Personal
+E0411,2025-06-05,Resignation,Compensation
+E0414,2025-05-09,Resignation,Career Growth
+E0420,2025-03-04,Resignation,Career Growth
+E0423,2025-07-12,Personal Reasons,Career Growth
+E0427,2025-02-07,Personal Reasons,Workload
+E0434,2025-10-14,Personal Reasons,Workload
+E0449,2025-07-05,Termination,Compensation
+E0455,2025-07-26,Personal Reasons,Personal
+E0462,2025-10-08,Resignation,Personal
+E0463,2025-08-17,Termination,Relocation
+E0466,2025-11-08,Termination,Relocation
+E0469,2025-04-19,Termination,Personal
+E0481,2025-04-26,Termination,Relocation
+E0488,2025-10-07,Resignation,Personal
+E0493,2025-10-23,Resignation,Career Growth
