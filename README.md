@@ -110,8 +110,5 @@ Use the following only after you have personally imported the data, run and unde
 
 If the dashboard is not yet built, do not use the third bullet as a completed achievement. Instead, list this as **Portfolio project (in progress)** or wait until the report is complete.
 
-## Suggested GitHub repository description
-`End-to-end workforce analytics case study using synthetic HR data, PostgreSQL SQL analysis and a Power BI dashboard blueprint to explore headcount, attrition, attendance and workforce mix.`
-
 ## Disclaimer
 This is an independent learning project built with synthetic data. It is not affiliated with or endorsed by any employer. No confidential, proprietary or personally identifiable information is included.
