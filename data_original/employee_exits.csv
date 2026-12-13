@@ -1,0 +1,65 @@
+exit_id,employee_id,exit_date,exit_type,exit_reason
+X001,E0323,2025-12-03,Involuntary,Personal Reasons
+X002,E0485,2025-10-16,Voluntary,Performance
+X003,E0169,2025-04-09,Involuntary,Personal Reasons
+X004,E0051,2025-06-26,Involuntary,Personal Reasons
+X005,E0150,2025-03-06,Involuntary,Career Growth
+X006,E0472,2025-02-07,Involuntary,Relocation
+X007,E0212,2025-12-21,Involuntary,Relocation
+X008,E0411,2025-09-06,Involuntary,Relocation
+X009,E0015,2025-12-03,Voluntary,Career Growth
+X010,E0374,2025-02-23,Involuntary,Personal Reasons
+X011,E0234,2025-03-23,Involuntary,Relocation
+X012,E0435,2025-06-13,Voluntary,Performance
+X013,E0457,2025-02-28,Involuntary,Relocation
+X014,E0130,2025-10-03,Involuntary,Compensation
+X015,E0184,2025-08-27,Voluntary,Compensation
+X016,E0420,2025-09-05,Involuntary,Career Growth
+X017,E0350,2025-08-08,Voluntary,Compensation
+X018,E0177,2025-04-15,Voluntary,Compensation
+X019,E0181,2025-01-10,Voluntary,Career Growth
+X020,E0499,2025-10-16,Involuntary,Performance
+X021,E0495,2025-09-18,Voluntary,Performance
+X022,E0128,2025-03-28,Involuntary,Relocation
+X023,E0142,2025-07-24,Involuntary,Personal Reasons
+X024,E0229,2025-05-14,Involuntary,Personal Reasons
+X025,E0402,2025-04-11,Involuntary,Career Growth
+X026,E0025,2025-12-05,Involuntary,Compensation
+X027,E0167,2025-09-19,Voluntary,Career Growth
+X028,E0235,2025-09-23,Involuntary,Relocation
+X029,E0358,2025-06-04,Voluntary,Personal Reasons
+X030,E0326,2025-12-23,Voluntary,Performance
+X031,E0135,2025-05-19,Voluntary,Performance
+X032,E0394,2025-10-15,Involuntary,Relocation
+X033,E0407,2025-07-03,Voluntary,Career Growth
+X034,E0083,2025-09-15,Voluntary,Personal Reasons
+X035,E0108,2025-08-28,Voluntary,Career Growth
+X036,E0286,2025-11-12,Voluntary,Personal Reasons
+X037,E0395,2025-10-09,Voluntary,Relocation
+X038,E0443,2025-08-14,Voluntary,Performance
+X039,E0281,2025-04-22,Involuntary,Personal Reasons
+X040,E0332,2025-09-23,Involuntary,Personal Reasons
+X041,E0165,2025-04-19,Involuntary,Compensation
+X042,E0380,2025-09-22,Involuntary,Career Growth
+X043,E0206,2025-10-02,Involuntary,Relocation
+X044,E0386,2025-02-25,Voluntary,Relocation
+X045,E0179,2025-02-17,Involuntary,Compensation
+X046,E0400,2025-12-07,Voluntary,Relocation
+X047,E0418,2025-03-27,Voluntary,Career Growth
+X048,E0089,2025-11-16,Voluntary,Personal Reasons
+X049,E0433,2025-02-04,Involuntary,Relocation
+X050,E0256,2025-12-22,Involuntary,Performance
+X051,E0439,2025-07-23,Involuntary,Compensation
+X052,E0046,2025-06-06,Voluntary,Personal Reasons
+X053,E0171,2025-06-06,Involuntary,Personal Reasons
+X054,E0316,2025-08-03,Voluntary,Personal Reasons
+X055,E0276,2025-07-07,Voluntary,Personal Reasons
+X056,E0379,2025-11-21,Voluntary,Personal Reasons
+X057,E0413,2025-08-25,Voluntary,Relocation
+X058,E0429,2025-05-01,Voluntary,Relocation
+X059,E0117,2025-01-22,Involuntary,Career Growth
+X060,E0163,2025-03-01,Voluntary,Career Growth
+X061,E0425,2025-06-13,Involuntary,Career Growth
+X062,E0157,2025-10-19,Involuntary,Career Growth
+X063,E0052,2025-03-07,Involuntary,Compensation
+X064,E0469,2025-09-07,Involuntary,Career Growth

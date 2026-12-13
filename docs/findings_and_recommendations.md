@@ -1,53 +1,28 @@
-# Findings and recommendations (synthetic data)
+# Findings and recommendations
 
-## Descriptive outputs from the generated dataset
-- First snapshot headcount: **415**.
-- Latest snapshot headcount (2025-12-01): **441**.
-- Exit events: **64**.
-- Attendance rows: **9900**.
-- Present share of attendance records: **89.11%**.
-- Absent share of attendance records: **4.31%**.
+All figures come from the corrected synthetic dataset (see `data_fixes_changelog.md`) and illustrate the method. They are not real company findings.
 
-### Latest snapshot headcount by department
-| department       |   headcount |
-|:-----------------|------------:|
-| HR               |          85 |
-| Finance          |          76 |
-| Quality          |          74 |
-| Customer Support |          72 |
-| Operations       |          67 |
-| Technology       |          67 |
+## 1. Which department has the highest attrition?
+- Metric: annual attrition % = exits / average monthly headcount, Jan-Dec 2025 (query 15).
+- Result: Finance 20.9% (17 exits), Customer Support 18.3%, Operations 14.9%, Technology 10.7%, Human Resources 9.8%.
+- Interpretation: Finance and Customer Support lose a noticeably larger share of staff than HR or Technology.
+- Recommendation: review role, workload and pay drivers in Finance and Customer Support first.
+- Limitation: small counts (10-17 exits per department); synthetic data.
 
-### Exit reason counts
-| exit_reason   |   exit_count |
-|:--------------|-------------:|
-| Compensation  |           18 |
-| Career Growth |           14 |
-| Workload      |           13 |
-| Personal      |           13 |
-| Relocation    |            6 |
+## 2. What is the overall attrition rate?
+- Result: 64 exits / 440.8 average headcount = 14.52% for 2025 (query 16).
 
-### Average monthly salary by department (fictional INR)
-| department       |   average_monthly_salary |
-|:-----------------|-------------------------:|
-| Customer Support |                  72974.2 |
-| Finance          |                  72488.7 |
-| Operations       |                  70635.5 |
-| Technology       |                  68179.5 |
-| Quality          |                  67486.1 |
-| HR               |                  64899.8 |
+## 3. Is there a seasonal pattern?
+- Result: monthly attrition is 0.5%-2.0%, peaking in September (9 exits, 2.04%) and lowest in January (0.46%) (query 14).
+- Limitation: one year of data cannot show seasonality.
 
-## Recommendations for an analyst presenting this case
-1. Start with the workforce trend and confirm the selected snapshot date.
-2. Separate headcount movement from exit-event volume; they are related but not interchangeable.
-3. Use department and location filters to identify where deeper investigation may be useful.
-4. Treat exit reasons as descriptive categories, not proof of root cause.
-5. Treat attendance patterns cautiously because only 150 employees are sampled and the attendance period is three months.
-6. Avoid making causal claims such as “low salary caused attrition” unless supported by additional analysis.
+## 4. Why do people leave?
+- Result: 56 of 64 exits (87.5%) are voluntary. Top reasons: Personal Reasons (17), Relocation (15), Career Growth (15) (queries 4-5).
+- Limitation: exit type is derived from reason by rule, not recorded independently.
 
-## Limitations
-- All records are synthetic.
-- The dataset is designed for SQL and Power BI practice, not HR decision-making.
-- Generated distributions are not representative of any particular industry or employer.
-- Attendance coverage is partial.
-- The attrition proxy is intentionally simple and must be replaced with an agreed definition in a real business context.
+## 5. How long do people stay before leaving?
+- Result: average tenure at exit is about 4.1 years; Customer Support is shortest (3.6) and Operations longest (5.0) (query 17).
+
+## 6. Attendance
+- Result: Present 70.9%, Work From Home 18.0%, Absent 6.1%, Leave 5.0% (query 9). Department differences are small (70.2%-72.6%, query 18).
+- Limitation: only 132 of 500 employees and only Oct-Dec 2025; Work From Home is counted as not Present.

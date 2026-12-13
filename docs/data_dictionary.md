@@ -1,45 +1,39 @@
 # Data dictionary
 
-## `employees.csv`
-| Column | Type | Description |
-|---|---|---|
-| employee_id | Text | Synthetic unique employee key |
-| department | Text | Department label |
-| job_role | Text | Job role |
-| location | Text | Work location |
-| hire_date | Date | Hire date |
-| employment_type | Text | Full-time or Contract |
-| monthly_salary | Numeric | Fictional monthly salary in INR |
+All data is synthetic and created for portfolio learning.
 
-## `monthly_workforce.csv`
-| Column | Type | Description |
-|---|---|---|
-| snapshot_month | Date | Month represented by the workforce snapshot |
-| employee_id | Text | Employee key |
-| department | Text | Department at snapshot |
-| location | Text | Location at snapshot |
-| job_role | Text | Job role at snapshot |
-| monthly_salary | Numeric | Fictional monthly salary |
+## employees.csv
+- employee_id: unique synthetic employee key
+- employee_name: generated display name
+- department: department label
+- job_level: role seniority band
+- location: work location
+- gender: synthetic category; use cautiously and avoid unsupported conclusions
+- hire_date: hire date
+- employment_status: `Active` or `Exited`. `Exited` exactly matches employees with a row in employee_exits.
 
-## `employee_exits.csv`
-| Column | Type | Description |
-|---|---|---|
-| employee_id | Text | Employee key |
-| exit_date | Date | Fictional exit date |
-| exit_type | Text | Resignation, Termination or Personal Reasons |
-| exit_reason | Text | Fictional reason category |
+## monthly_workforce.csv
+- snapshot_month: first day of snapshot month
+- employee_id: employee key
+- department, location: attributes at snapshot time
+- employment_status: `Active` or `On Leave`
+- fte: full-time-equivalent fraction (0 < fte <= 1)
 
-## `attendance.csv`
-| Column | Type | Description |
-|---|---|---|
-| attendance_date | Date | Attendance date |
-| employee_id | Text | Employee key |
-| attendance_status | Text | Present, Absent, Leave or Holiday |
-| scheduled_hours | Numeric | Scheduled hours |
-| actual_hours | Numeric | Recorded actual hours |
+Row rule: an employee appears in a month if they were hired on or before the last day of that month and did not exit before the first day of that month. Headcount for a month therefore means "employed at any point in that month".
 
-## Grain
-- `employees`: one row per employee.
-- `monthly_workforce`: one row per employee per snapshot month.
-- `employee_exits`: one row per employee exit event in this generated sample.
-- `attendance`: one row per employee per attendance date in the sample.
+## employee_exits.csv
+- exit_id: unique exit record key
+- employee_id: employee key (one exit per employee)
+- exit_date: exit date (never before hire_date)
+- exit_type: `Voluntary` or `Involuntary`
+- exit_reason: Personal Reasons, Relocation, Career Growth, Compensation, Performance
+
+Rule: Performance = Involuntary; every other reason = Voluntary.
+
+## attendance.csv
+- attendance_id: unique attendance row key
+- employee_id: employee key
+- attendance_date: weekday date between the employee's hire date and exit date
+- attendance_status: Present, Absent, Work From Home, or Leave
+
+Coverage: 132 employees, 1 Oct - 23 Dec 2025 only.

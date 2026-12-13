@@ -6,35 +6,39 @@
 ![Data](https://img.shields.io/badge/Data-Synthetic-orange)
 
 ## Project summary
-An end-to-end workforce analytics portfolio case study. The project uses fictional employee, monthly workforce snapshot, exit-event and attendance data to explore headcount movement, attrition patterns, attendance and compensation.
+A workforce analytics portfolio case study. It uses fictional employee, monthly workforce snapshot, exit-event and attendance data to explore headcount movement, attrition rates, tenure at exit and attendance patterns, using PostgreSQL.
 
-**Important:** Every record in this repository is synthetic and generated for learning and demonstration. It is not Cognizant data, client data, or real employee information.
+**Important:** Every record in this repository is synthetic and generated for learning and demonstration. It is not data from any employer or client, and it contains no real employee information.
 
 ## Business problem
-Operations leaders need a consistent view of workforce size, employee exits, attendance and workforce mix to identify where further investigation may be needed. This project demonstrates how a Data Analyst can structure source data, query it with SQL, define metrics and present findings in Power BI.
+Operations leaders need a consistent view of workforce size, employee exits and attendance to identify where further investigation may be needed. This project shows how to structure source data, validate it, query it with SQL and define attrition metrics.
 
 ## Objectives
 - Track monthly workforce headcount and department mix.
-- Examine exit volumes, exit reasons and department-level patterns.
+- Calculate monthly, company-wide and department-level attrition rates.
+- Examine exit reasons, exit types and tenure at exit.
 - Summarise attendance and absence patterns for a sampled population.
-- Compare average monthly salary across departments.
-- Build a reproducible SQL-to-Power BI analytical workflow.
+- Validate data quality with structural and logical SQL checks.
 
 ## Dataset
 | File | Rows | Description |
 |---|---:|---|
 | `data/employees.csv` | 500 | Employee master data |
-| `data/monthly_workforce.csv` | 5,230 | Monthly employee snapshots |
+| `data/monthly_workforce.csv` | 5,290 | Monthly employee snapshots (Jan-Dec 2025) |
 | `data/employee_exits.csv` | 64 | Employee exit events |
-| `data/attendance.csv` | 9,900 | Daily attendance sample |
+| `data/attendance.csv` | 6,211 | Daily attendance sample |
 
 ### Data scope and caveats
-- Employee master and workforce snapshots represent a fictional workforce.
-- Monthly workforce snapshots cover January–December 2025.
-- Attendance records cover 150 sampled employees from October–December 2025.
-- Exit events are generated for demonstration and should not be interpreted as real-world benchmarks.
-- Attendance rate is calculated as Present records divided by all attendance records in this sample. In a production report, holidays and approved leave may need to be excluded from the denominator depending on the agreed business definition.
-- The monthly attrition proxy should be defined with HR stakeholders before being called an official attrition rate. This portfolio uses exits divided by the month's headcount as a simple proxy, not a universal HR standard.
+- Monthly snapshots cover January-December 2025. An employee appears in a month if they were hired by the end of that month and had not exited before it began, so headcount means "employed at any point in the month" (includes people on leave).
+- Attendance covers 132 sampled employees from October-December 2025 only.
+- Exit type is derived from exit reason by a simple rule: Performance = Involuntary, every other reason = Voluntary.
+- FTE values vary month to month for the same employee (synthetic noise).
+- The dataset has no salary, compensation or employment-type fields.
+- Attrition rate = exits in the period / average headcount in the period. This is a simple proxy and should be agreed with HR stakeholders before being called an official rate.
+- Attendance "present rate" counts only Present records; Work From Home is counted separately.
+
+### Data quality
+The first version of the data contained logical errors (for example employees appearing in snapshots after they left). These were found with SQL checks and corrected. See `docs/data_fixes_changelog.md`. The original files are kept in `data_original/` for reference.
 
 ## Repository structure
 ```text
@@ -44,6 +48,7 @@ workforce_operations_attrition_analytics/
 │   ├── monthly_workforce.csv
 │   ├── employee_exits.csv
 │   └── attendance.csv
+├── data_original/            (first version, before corrections)
 ├── sql/
 │   ├── 01_create_tables.sql
 │   ├── 02_data_quality_checks.sql
@@ -53,6 +58,7 @@ workforce_operations_attrition_analytics/
 │   └── dashboard_blueprint.md
 ├── docs/
 │   ├── data_dictionary.md
+│   ├── data_fixes_changelog.md
 │   ├── metric_definitions.md
 │   ├── findings_and_recommendations.md
 │   └── interview_talking_points.md
@@ -61,54 +67,54 @@ workforce_operations_attrition_analytics/
 ```
 
 ## Tools
-- PostgreSQL SQL: table design, joins, aggregations, CTEs, conditional aggregation and data quality checks.
-- Power BI: data modelling, DAX measures, slicers, KPI cards and report visuals.
+- PostgreSQL: table design with constraints and indexes, joins, aggregations, CTEs, window functions (SUM OVER, RANK), conditional aggregation and data quality checks.
+- Power BI: dashboard blueprint and DAX measures (design only, see status below).
 - CSV: source data exchange.
+
+## SQL overview
+- `01_create_tables.sql`: four tables with primary keys, foreign keys, CHECK constraints and indexes.
+- `02_data_quality_checks.sql`: 16 checks, including logical checks (exit before hire, snapshots after exit, status mismatches, abnormal monthly headcount).
+- `03_business_analysis.sql`: 18 queries covering headcount, exits, attendance, monthly and department attrition rates, tenure at exit.
 
 ## Key analytical questions
 1. How did monthly headcount change over the year?
-2. Which departments had the largest headcount in the latest snapshot?
-3. How many exit events were recorded, and how did they vary by month?
-4. Which exit reasons appeared most often in the synthetic data?
-5. What attendance and absence patterns appeared in the sampled records?
-6. How did average monthly salary vary by department?
+2. What is the monthly and annual attrition rate?
+3. Which departments have the highest attrition rate?
+4. Which exit reasons appeared most often?
+5. How long do employees stay before leaving?
+6. What attendance and absence patterns appear in the sampled records?
 
 ## Reproducing the analysis
 1. Create a PostgreSQL database.
 2. Run `sql/01_create_tables.sql`.
-3. Import the four CSV files into the corresponding tables. Ensure date columns are parsed as `DATE`.
-4. Run `sql/02_data_quality_checks.sql` and resolve any unexpected results.
+3. Import the four CSV files into the matching tables (load `employees` first). Ensure date columns are parsed as `DATE`.
+4. Run `sql/02_data_quality_checks.sql`. Checks 2-15 should return no rows.
 5. Run `sql/03_business_analysis.sql`.
-6. Import the tables into Power BI and follow `power_bi/dashboard_blueprint.md`.
-7. Add measures from `power_bi/dax_measures.md`.
-8. Validate dashboard totals against SQL outputs before publishing.
 
-## Dashboard pages
-1. **Workforce Overview:** latest headcount, monthly headcount trend, department and location distribution.
-2. **Attrition Analysis:** exit volume by month, department and reason; show the metric definition clearly.
-3. **Attendance Analysis:** present/absent/leave breakdown, attendance rate and absence rate; disclose sample scope.
-4. **Workforce Mix & Compensation:** employee mix by role and employment type, average salary by department.
+## Power BI status
+`power_bi/` contains a dashboard blueprint and DAX measures. The report itself has not been built yet.
 
 ## Current data observations
-These are descriptive outputs from the generated sample, not claims about a real employer:
-- First monthly snapshot headcount: **415**.
-- Latest monthly snapshot headcount (2025-12-01): **441**.
-- Exit events in the generated file: **64**.
-- Attendance records: **9,900**.
-- Present share of attendance records: **89.1%**.
-- Absent share of attendance records: **4.3%**.
+Descriptive outputs from the generated sample, not claims about a real employer:
+- Monthly headcount: **432** in January, **443** in December 2025.
+- Exit events: **64**; 56 voluntary and 8 involuntary.
+- Company-wide annual attrition: **14.5%** (64 exits / 440.8 average headcount).
+- Highest department attrition: Finance **20.9%**; lowest: Human Resources **9.8%**.
+- Average tenure at exit: about **4.1 years**.
+- Attendance records: **6,211**. Present **70.9%**, Work From Home **18.0%**, Absent **6.1%**, Leave **5.0%**.
 
 See `docs/findings_and_recommendations.md` for interpretation and limitations.
 
 ## Resume wording
-Use the following only after you have personally imported the data, run and understood the SQL, built the Power BI report, and validated the metrics:
+**Workforce Operations & Attrition Analytics | PostgreSQL**
+- Designed a PostgreSQL schema (keys, constraints, indexes) for synthetic workforce data covering 500 employees, monthly headcount snapshots, exit events and attendance records.
+- Wrote 18 analysis queries using joins, CTEs, window functions and conditional aggregation to calculate monthly and department-level attrition rates, tenure at exit and attendance patterns.
+- Audited the dataset with SQL validation checks, identified and corrected logical inconsistencies (e.g. employees in snapshots after exit), and documented each fix.
 
-**Workforce Operations & Attrition Analytics | PostgreSQL, Power BI**
-- Analysed synthetic workforce data across 500 employee records, monthly headcount snapshots, exit events and attendance records using SQL.
-- Developed SQL analyses using joins, aggregations, CTEs and conditional logic to examine headcount trends, employee exits, attendance and workforce mix.
-- Built an interactive Power BI report with KPI cards, trend analysis and department-level views; validated key measures against SQL outputs.
+Add a Power BI bullet only after the report is actually built.
 
-If the dashboard is not yet built, do not use the third bullet as a completed achievement. Instead, list this as **Portfolio project (in progress)** or wait until the report is complete.
+## Suggested GitHub repository description
+`Workforce analytics case study using synthetic HR data and PostgreSQL: attrition rates, headcount trends, tenure at exit, attendance and data quality validation.`
 
 ## Disclaimer
 This is an independent learning project built with synthetic data. It is not affiliated with or endorsed by any employer. No confidential, proprietary or personally identifiable information is included.

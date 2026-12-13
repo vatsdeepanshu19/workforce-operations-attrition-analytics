@@ -1,16 +1,16 @@
-# Metric definitions
+# Metric definitions and cautions
 
-| Metric | Definition used in this portfolio | Important caveat |
-|---|---|---|
-| Headcount | Distinct employees in a monthly workforce snapshot | Use the latest snapshot for current headcount |
-| Exit count | Count of rows in employee_exits | Counts generated exit events |
-| Monthly attrition proxy | Monthly exit count divided by that month's snapshot headcount | A simplified proxy, not a universal HR definition |
-| Present share | Present attendance records divided by all attendance records | Includes Leave and Holiday in denominator |
-| Absent share | Absent attendance records divided by all attendance records | Confirm business denominator before production use |
-| Average monthly salary | Arithmetic mean of monthly_salary by department | Synthetic amounts; not compensation benchmarking |
+- Employee records: distinct employee IDs in `employees`.
+- Exit count: number of rows in `employee_exits` for the selected period.
+- Attendance records: number of rows in `attendance`.
+- Present days: attendance rows with status `Present`.
+- Present percentage: present days divided by all attendance records in the selected context.
 
-## How a real organisation might define attrition
-A common convention is:
-`Attrition rate = employees who exited during period / average headcount during period × 100`
+## Attrition rate (used in this project)
+Attrition rate % = exits in the period / average headcount in the period x 100.
+- Monthly: exits in the month / that month's headcount (monthly_workforce rows).
+- Annual: total exits / average of the 12 monthly headcounts.
+- Department version uses department exits and the department's average monthly headcount.
+- Headcount includes employees on leave. It is a simplified measure, not an official HR figure.
 
-However, organisations differ in treatment of voluntary/involuntary exits, transfers, contractors, and average headcount calculation. Always agree the definition with HR or Finance before reporting.
+A formal attrition rate usually needs a clearly defined period and average headcount denominator. Do not divide total exits by an arbitrary employee count and label it an official attrition rate. The sample data is synthetic and does not represent a real employer.

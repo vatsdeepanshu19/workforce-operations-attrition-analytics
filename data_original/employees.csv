@@ -1,0 +1,501 @@
+employee_id,employee_name,department,job_level,location,gender,hire_date,employment_status
+E0001,Employee 001,Operations,Senior Analyst,Bengaluru,Female,2018-12-05,Active
+E0002,Employee 002,Operations,Team Lead,Delhi,Female,2019-10-03,Active
+E0003,Employee 003,Customer Support,Manager,Delhi,Not Disclosed,2021-09-07,Active
+E0004,Employee 004,Human Resources,Team Lead,Chennai,Male,2024-04-26,Active
+E0005,Employee 005,Operations,Team Lead,Hyderabad,Male,2020-12-05,Active
+E0006,Employee 006,Customer Support,Associate,Pune,Female,2023-02-12,Active
+E0007,Employee 007,Finance,Team Lead,Chennai,Female,2022-01-13,Active
+E0008,Employee 008,Operations,Manager,Hyderabad,Not Disclosed,2022-11-07,Active
+E0009,Employee 009,Operations,Analyst,Hyderabad,Female,2018-11-28,Active
+E0010,Employee 010,Customer Support,Senior Analyst,Pune,Not Disclosed,2019-07-27,Active
+E0011,Employee 011,Finance,Senior Analyst,Bengaluru,Not Disclosed,2020-06-09,Active
+E0012,Employee 012,Operations,Analyst,Bengaluru,Male,2020-09-13,Active
+E0013,Employee 013,Finance,Senior Analyst,Delhi,Female,2021-11-27,Active
+E0014,Employee 014,Operations,Senior Analyst,Delhi,Female,2023-07-19,Active
+E0015,Employee 015,Finance,Team Lead,Pune,Not Disclosed,2021-11-15,Active
+E0016,Employee 016,Customer Support,Analyst,Chennai,Not Disclosed,2022-03-09,Active
+E0017,Employee 017,Human Resources,Team Lead,Hyderabad,Female,2024-10-05,Active
+E0018,Employee 018,Human Resources,Associate,Delhi,Female,2025-02-21,Active
+E0019,Employee 019,Customer Support,Associate,Pune,Male,2024-10-20,Active
+E0020,Employee 020,Technology,Associate,Delhi,Not Disclosed,2022-09-18,Active
+E0021,Employee 021,Finance,Senior Analyst,Pune,Female,2023-02-15,Active
+E0022,Employee 022,Operations,Analyst,Chennai,Female,2022-09-28,Active
+E0023,Employee 023,Finance,Senior Analyst,Bengaluru,Not Disclosed,2021-03-25,Active
+E0024,Employee 024,Human Resources,Senior Analyst,Pune,Female,2018-10-04,Active
+E0025,Employee 025,Finance,Associate,Bengaluru,Not Disclosed,2022-04-03,Active
+E0026,Employee 026,Operations,Manager,Bengaluru,Female,2025-02-22,Active
+E0027,Employee 027,Technology,Manager,Chennai,Male,2020-05-07,Active
+E0028,Employee 028,Human Resources,Senior Analyst,Pune,Not Disclosed,2021-12-21,Active
+E0029,Employee 029,Finance,Team Lead,Delhi,Female,2025-09-08,Active
+E0030,Employee 030,Operations,Manager,Chennai,Female,2023-01-19,Active
+E0031,Employee 031,Customer Support,Associate,Bengaluru,Female,2018-02-02,Active
+E0032,Employee 032,Finance,Analyst,Hyderabad,Not Disclosed,2019-09-16,Active
+E0033,Employee 033,Customer Support,Manager,Chennai,Male,2020-12-08,Active
+E0034,Employee 034,Technology,Associate,Delhi,Not Disclosed,2024-04-14,Active
+E0035,Employee 035,Finance,Team Lead,Delhi,Not Disclosed,2024-07-21,Active
+E0036,Employee 036,Operations,Senior Analyst,Delhi,Female,2018-07-07,Active
+E0037,Employee 037,Customer Support,Team Lead,Bengaluru,Male,2025-03-15,Active
+E0038,Employee 038,Customer Support,Manager,Delhi,Female,2019-08-21,Active
+E0039,Employee 039,Human Resources,Analyst,Bengaluru,Male,2018-02-16,Active
+E0040,Employee 040,Technology,Associate,Bengaluru,Male,2021-07-01,Active
+E0041,Employee 041,Technology,Senior Analyst,Pune,Not Disclosed,2022-08-24,Active
+E0042,Employee 042,Human Resources,Analyst,Hyderabad,Female,2025-03-02,Active
+E0043,Employee 043,Human Resources,Senior Analyst,Delhi,Female,2018-12-19,Active
+E0044,Employee 044,Technology,Manager,Delhi,Female,2020-01-03,Active
+E0045,Employee 045,Human Resources,Analyst,Pune,Female,2019-11-19,Active
+E0046,Employee 046,Customer Support,Associate,Pune,Not Disclosed,2018-10-19,Active
+E0047,Employee 047,Human Resources,Analyst,Hyderabad,Female,2023-05-09,Active
+E0048,Employee 048,Technology,Senior Analyst,Pune,Male,2020-11-25,Active
+E0049,Employee 049,Operations,Manager,Chennai,Female,2018-08-03,Active
+E0050,Employee 050,Human Resources,Senior Analyst,Bengaluru,Male,2021-09-03,Active
+E0051,Employee 051,Customer Support,Analyst,Pune,Not Disclosed,2023-05-23,Active
+E0052,Employee 052,Finance,Manager,Hyderabad,Not Disclosed,2018-11-04,Active
+E0053,Employee 053,Customer Support,Associate,Chennai,Female,2022-02-09,Active
+E0054,Employee 054,Finance,Senior Analyst,Bengaluru,Not Disclosed,2021-12-21,Active
+E0055,Employee 055,Finance,Associate,Delhi,Not Disclosed,2025-05-14,Active
+E0056,Employee 056,Finance,Senior Analyst,Bengaluru,Not Disclosed,2018-01-09,Active
+E0057,Employee 057,Customer Support,Team Lead,Chennai,Female,2025-09-04,Active
+E0058,Employee 058,Operations,Associate,Hyderabad,Not Disclosed,2020-09-18,Active
+E0059,Employee 059,Customer Support,Associate,Hyderabad,Male,2024-03-26,Active
+E0060,Employee 060,Operations,Analyst,Delhi,Male,2023-04-25,Active
+E0061,Employee 061,Human Resources,Analyst,Bengaluru,Female,2024-10-26,Active
+E0062,Employee 062,Customer Support,Analyst,Hyderabad,Male,2024-01-26,Active
+E0063,Employee 063,Customer Support,Associate,Pune,Female,2022-03-28,Active
+E0064,Employee 064,Technology,Team Lead,Hyderabad,Male,2021-04-27,Active
+E0065,Employee 065,Customer Support,Analyst,Pune,Male,2021-01-09,Active
+E0066,Employee 066,Operations,Manager,Pune,Not Disclosed,2022-06-27,Active
+E0067,Employee 067,Human Resources,Associate,Hyderabad,Female,2023-01-19,Active
+E0068,Employee 068,Finance,Manager,Pune,Male,2018-02-24,Active
+E0069,Employee 069,Finance,Manager,Delhi,Male,2024-10-19,Active
+E0070,Employee 070,Customer Support,Team Lead,Delhi,Not Disclosed,2022-01-26,Active
+E0071,Employee 071,Human Resources,Team Lead,Delhi,Not Disclosed,2021-06-11,Active
+E0072,Employee 072,Human Resources,Associate,Hyderabad,Not Disclosed,2023-11-10,Active
+E0073,Employee 073,Technology,Senior Analyst,Chennai,Female,2023-07-07,Active
+E0074,Employee 074,Technology,Analyst,Chennai,Not Disclosed,2024-11-10,Active
+E0075,Employee 075,Technology,Senior Analyst,Bengaluru,Male,2018-05-26,Active
+E0076,Employee 076,Human Resources,Team Lead,Pune,Not Disclosed,2023-08-07,Active
+E0077,Employee 077,Human Resources,Analyst,Delhi,Male,2025-12-17,Active
+E0078,Employee 078,Human Resources,Analyst,Hyderabad,Female,2023-02-26,Active
+E0079,Employee 079,Customer Support,Associate,Bengaluru,Male,2020-01-20,Active
+E0080,Employee 080,Operations,Manager,Bengaluru,Not Disclosed,2025-07-23,Active
+E0081,Employee 081,Technology,Analyst,Bengaluru,Not Disclosed,2025-07-23,Active
+E0082,Employee 082,Operations,Analyst,Bengaluru,Not Disclosed,2019-07-17,Active
+E0083,Employee 083,Technology,Analyst,Delhi,Male,2018-09-05,Active
+E0084,Employee 084,Technology,Manager,Chennai,Male,2023-08-27,Active
+E0085,Employee 085,Human Resources,Team Lead,Pune,Male,2025-03-25,Active
+E0086,Employee 086,Customer Support,Team Lead,Bengaluru,Male,2022-09-15,Active
+E0087,Employee 087,Operations,Senior Analyst,Hyderabad,Male,2022-04-18,Active
+E0088,Employee 088,Operations,Analyst,Pune,Not Disclosed,2020-03-05,Active
+E0089,Employee 089,Customer Support,Team Lead,Hyderabad,Not Disclosed,2019-07-15,Active
+E0090,Employee 090,Technology,Team Lead,Pune,Not Disclosed,2018-04-23,Active
+E0091,Employee 091,Operations,Associate,Hyderabad,Male,2024-08-25,Active
+E0092,Employee 092,Technology,Manager,Chennai,Female,2024-09-16,Active
+E0093,Employee 093,Customer Support,Team Lead,Delhi,Male,2022-07-11,Active
+E0094,Employee 094,Technology,Analyst,Chennai,Not Disclosed,2020-08-01,Active
+E0095,Employee 095,Technology,Team Lead,Bengaluru,Male,2018-02-06,Active
+E0096,Employee 096,Operations,Senior Analyst,Bengaluru,Male,2022-07-11,Active
+E0097,Employee 097,Finance,Team Lead,Hyderabad,Female,2024-05-16,Active
+E0098,Employee 098,Operations,Analyst,Delhi,Not Disclosed,2018-06-02,Active
+E0099,Employee 099,Operations,Associate,Chennai,Female,2021-04-08,Active
+E0100,Employee 100,Customer Support,Associate,Chennai,Female,2025-11-15,Active
+E0101,Employee 101,Finance,Manager,Chennai,Not Disclosed,2023-03-23,Active
+E0102,Employee 102,Operations,Associate,Chennai,Female,2020-05-10,Active
+E0103,Employee 103,Human Resources,Analyst,Delhi,Not Disclosed,2024-07-23,Active
+E0104,Employee 104,Customer Support,Senior Analyst,Chennai,Female,2019-12-26,Active
+E0105,Employee 105,Human Resources,Manager,Pune,Not Disclosed,2018-06-12,Active
+E0106,Employee 106,Operations,Team Lead,Pune,Female,2023-01-14,Active
+E0107,Employee 107,Finance,Analyst,Pune,Female,2025-12-24,Active
+E0108,Employee 108,Human Resources,Manager,Pune,Male,2022-10-14,Active
+E0109,Employee 109,Human Resources,Analyst,Delhi,Male,2022-06-15,Active
+E0110,Employee 110,Customer Support,Manager,Pune,Male,2025-10-01,Active
+E0111,Employee 111,Technology,Team Lead,Bengaluru,Male,2023-03-26,Active
+E0112,Employee 112,Finance,Manager,Hyderabad,Not Disclosed,2023-05-01,Active
+E0113,Employee 113,Human Resources,Analyst,Pune,Male,2021-02-18,Active
+E0114,Employee 114,Customer Support,Team Lead,Pune,Female,2025-11-03,Active
+E0115,Employee 115,Finance,Analyst,Hyderabad,Not Disclosed,2021-07-19,Active
+E0116,Employee 116,Finance,Manager,Hyderabad,Male,2025-09-24,Active
+E0117,Employee 117,Human Resources,Team Lead,Hyderabad,Male,2023-06-09,Active
+E0118,Employee 118,Customer Support,Analyst,Hyderabad,Female,2019-12-24,Active
+E0119,Employee 119,Human Resources,Analyst,Pune,Male,2020-04-24,Active
+E0120,Employee 120,Human Resources,Analyst,Hyderabad,Female,2022-02-12,Active
+E0121,Employee 121,Customer Support,Manager,Bengaluru,Male,2022-01-02,Active
+E0122,Employee 122,Operations,Analyst,Pune,Female,2022-12-28,Active
+E0123,Employee 123,Operations,Team Lead,Pune,Male,2022-08-06,Active
+E0124,Employee 124,Operations,Associate,Delhi,Male,2022-08-16,Active
+E0125,Employee 125,Operations,Analyst,Chennai,Male,2018-03-03,Active
+E0126,Employee 126,Customer Support,Team Lead,Chennai,Not Disclosed,2019-09-26,Active
+E0127,Employee 127,Human Resources,Team Lead,Pune,Male,2021-09-10,Active
+E0128,Employee 128,Human Resources,Manager,Chennai,Female,2024-05-20,Active
+E0129,Employee 129,Operations,Analyst,Hyderabad,Not Disclosed,2021-11-03,Active
+E0130,Employee 130,Customer Support,Manager,Delhi,Female,2021-03-01,Active
+E0131,Employee 131,Technology,Manager,Pune,Male,2025-12-02,Active
+E0132,Employee 132,Customer Support,Senior Analyst,Pune,Female,2022-12-22,Active
+E0133,Employee 133,Customer Support,Manager,Bengaluru,Male,2022-11-04,Active
+E0134,Employee 134,Human Resources,Analyst,Hyderabad,Female,2021-11-03,Active
+E0135,Employee 135,Operations,Manager,Chennai,Male,2020-05-15,Active
+E0136,Employee 136,Operations,Senior Analyst,Pune,Male,2025-12-17,Active
+E0137,Employee 137,Human Resources,Associate,Chennai,Female,2025-08-14,Active
+E0138,Employee 138,Finance,Associate,Bengaluru,Not Disclosed,2022-01-27,Active
+E0139,Employee 139,Human Resources,Senior Analyst,Chennai,Female,2018-11-25,Active
+E0140,Employee 140,Customer Support,Team Lead,Hyderabad,Female,2025-09-19,Active
+E0141,Employee 141,Technology,Team Lead,Hyderabad,Male,2025-02-11,Active
+E0142,Employee 142,Finance,Senior Analyst,Pune,Not Disclosed,2019-03-16,Active
+E0143,Employee 143,Finance,Associate,Pune,Female,2024-09-11,Active
+E0144,Employee 144,Finance,Team Lead,Chennai,Female,2023-02-22,Active
+E0145,Employee 145,Human Resources,Associate,Bengaluru,Not Disclosed,2025-07-12,Active
+E0146,Employee 146,Human Resources,Team Lead,Delhi,Female,2025-11-09,Active
+E0147,Employee 147,Human Resources,Team Lead,Pune,Female,2020-05-01,Active
+E0148,Employee 148,Human Resources,Analyst,Hyderabad,Not Disclosed,2021-12-01,Active
+E0149,Employee 149,Human Resources,Analyst,Delhi,Male,2024-02-04,Active
+E0150,Employee 150,Customer Support,Senior Analyst,Chennai,Not Disclosed,2025-12-09,Active
+E0151,Employee 151,Technology,Analyst,Pune,Not Disclosed,2025-08-05,Active
+E0152,Employee 152,Technology,Manager,Bengaluru,Female,2021-10-09,Active
+E0153,Employee 153,Technology,Senior Analyst,Delhi,Male,2023-09-24,Active
+E0154,Employee 154,Finance,Team Lead,Chennai,Male,2025-03-12,Active
+E0155,Employee 155,Finance,Senior Analyst,Bengaluru,Not Disclosed,2024-08-08,Active
+E0156,Employee 156,Human Resources,Team Lead,Delhi,Male,2024-04-24,Active
+E0157,Employee 157,Technology,Analyst,Pune,Female,2024-07-05,Active
+E0158,Employee 158,Human Resources,Team Lead,Delhi,Not Disclosed,2023-02-15,Active
+E0159,Employee 159,Operations,Analyst,Delhi,Male,2020-07-26,Active
+E0160,Employee 160,Finance,Team Lead,Delhi,Male,2023-10-28,Active
+E0161,Employee 161,Human Resources,Team Lead,Chennai,Female,2024-06-20,Active
+E0162,Employee 162,Operations,Senior Analyst,Bengaluru,Not Disclosed,2021-11-03,Active
+E0163,Employee 163,Technology,Associate,Pune,Female,2019-11-23,Active
+E0164,Employee 164,Finance,Senior Analyst,Delhi,Male,2018-01-12,Active
+E0165,Employee 165,Finance,Analyst,Chennai,Male,2024-03-19,Active
+E0166,Employee 166,Customer Support,Associate,Chennai,Male,2020-03-20,Active
+E0167,Employee 167,Customer Support,Analyst,Bengaluru,Male,2025-10-21,Active
+E0168,Employee 168,Finance,Associate,Pune,Male,2025-05-22,Active
+E0169,Employee 169,Human Resources,Team Lead,Hyderabad,Not Disclosed,2020-02-10,Active
+E0170,Employee 170,Technology,Senior Analyst,Bengaluru,Male,2022-08-28,Active
+E0171,Employee 171,Technology,Team Lead,Chennai,Male,2019-04-19,Active
+E0172,Employee 172,Finance,Team Lead,Hyderabad,Female,2022-01-19,Active
+E0173,Employee 173,Operations,Analyst,Chennai,Male,2025-05-08,Active
+E0174,Employee 174,Customer Support,Analyst,Delhi,Not Disclosed,2022-11-21,Active
+E0175,Employee 175,Operations,Associate,Chennai,Male,2022-08-24,Active
+E0176,Employee 176,Customer Support,Senior Analyst,Pune,Female,2019-05-07,Active
+E0177,Employee 177,Customer Support,Manager,Hyderabad,Female,2023-09-09,Active
+E0178,Employee 178,Technology,Senior Analyst,Delhi,Male,2022-12-03,Active
+E0179,Employee 179,Customer Support,Team Lead,Chennai,Male,2021-11-03,Active
+E0180,Employee 180,Technology,Manager,Delhi,Male,2018-05-12,Active
+E0181,Employee 181,Finance,Senior Analyst,Delhi,Not Disclosed,2024-11-08,Active
+E0182,Employee 182,Technology,Manager,Hyderabad,Not Disclosed,2018-10-08,Active
+E0183,Employee 183,Operations,Senior Analyst,Pune,Female,2025-12-05,Active
+E0184,Employee 184,Operations,Team Lead,Delhi,Female,2018-05-08,Active
+E0185,Employee 185,Human Resources,Team Lead,Hyderabad,Not Disclosed,2020-07-24,Active
+E0186,Employee 186,Human Resources,Analyst,Pune,Not Disclosed,2024-10-04,Active
+E0187,Employee 187,Technology,Associate,Hyderabad,Female,2024-05-15,Active
+E0188,Employee 188,Technology,Associate,Hyderabad,Not Disclosed,2021-06-21,Active
+E0189,Employee 189,Finance,Senior Analyst,Bengaluru,Female,2018-07-28,Active
+E0190,Employee 190,Technology,Analyst,Chennai,Female,2019-11-02,Active
+E0191,Employee 191,Finance,Manager,Bengaluru,Female,2021-03-27,Active
+E0192,Employee 192,Human Resources,Analyst,Bengaluru,Male,2021-10-25,Active
+E0193,Employee 193,Customer Support,Analyst,Bengaluru,Not Disclosed,2018-05-09,Active
+E0194,Employee 194,Customer Support,Associate,Bengaluru,Female,2019-11-12,Active
+E0195,Employee 195,Customer Support,Analyst,Hyderabad,Female,2023-01-05,Active
+E0196,Employee 196,Technology,Associate,Pune,Male,2019-12-25,Active
+E0197,Employee 197,Finance,Manager,Bengaluru,Not Disclosed,2019-08-02,Active
+E0198,Employee 198,Human Resources,Associate,Delhi,Male,2022-08-28,Active
+E0199,Employee 199,Technology,Associate,Pune,Not Disclosed,2024-11-15,Active
+E0200,Employee 200,Operations,Manager,Bengaluru,Female,2019-06-05,Active
+E0201,Employee 201,Finance,Manager,Chennai,Male,2023-07-15,Active
+E0202,Employee 202,Human Resources,Associate,Chennai,Not Disclosed,2024-02-28,Active
+E0203,Employee 203,Customer Support,Analyst,Pune,Male,2024-08-27,Active
+E0204,Employee 204,Technology,Associate,Hyderabad,Male,2024-07-11,Active
+E0205,Employee 205,Finance,Team Lead,Delhi,Female,2023-03-27,Active
+E0206,Employee 206,Operations,Associate,Hyderabad,Female,2019-07-18,Active
+E0207,Employee 207,Operations,Associate,Pune,Male,2023-11-28,Active
+E0208,Employee 208,Technology,Manager,Hyderabad,Male,2018-05-04,Active
+E0209,Employee 209,Human Resources,Team Lead,Bengaluru,Female,2021-03-12,Active
+E0210,Employee 210,Human Resources,Senior Analyst,Chennai,Female,2023-02-26,Active
+E0211,Employee 211,Technology,Senior Analyst,Delhi,Female,2018-10-09,Active
+E0212,Employee 212,Finance,Associate,Bengaluru,Female,2023-06-19,Active
+E0213,Employee 213,Technology,Associate,Delhi,Not Disclosed,2019-03-17,Active
+E0214,Employee 214,Customer Support,Team Lead,Hyderabad,Female,2024-07-12,Active
+E0215,Employee 215,Finance,Manager,Delhi,Female,2023-10-05,Active
+E0216,Employee 216,Customer Support,Associate,Hyderabad,Male,2018-11-22,Active
+E0217,Employee 217,Technology,Team Lead,Pune,Male,2025-10-07,Active
+E0218,Employee 218,Human Resources,Team Lead,Delhi,Male,2019-06-22,Active
+E0219,Employee 219,Human Resources,Senior Analyst,Delhi,Female,2025-09-13,Active
+E0220,Employee 220,Human Resources,Analyst,Hyderabad,Female,2018-01-25,Active
+E0221,Employee 221,Customer Support,Senior Analyst,Delhi,Female,2022-05-16,Active
+E0222,Employee 222,Technology,Team Lead,Chennai,Not Disclosed,2020-03-08,Active
+E0223,Employee 223,Human Resources,Team Lead,Delhi,Male,2023-02-01,Active
+E0224,Employee 224,Technology,Manager,Pune,Not Disclosed,2019-06-13,Active
+E0225,Employee 225,Technology,Team Lead,Delhi,Male,2022-02-06,Active
+E0226,Employee 226,Human Resources,Senior Analyst,Delhi,Male,2025-12-28,Active
+E0227,Employee 227,Operations,Manager,Pune,Not Disclosed,2021-07-03,Active
+E0228,Employee 228,Technology,Senior Analyst,Bengaluru,Male,2022-12-25,Active
+E0229,Employee 229,Customer Support,Associate,Chennai,Not Disclosed,2019-09-07,Active
+E0230,Employee 230,Finance,Analyst,Bengaluru,Female,2023-12-05,Active
+E0231,Employee 231,Finance,Manager,Bengaluru,Not Disclosed,2021-03-03,Active
+E0232,Employee 232,Customer Support,Manager,Chennai,Male,2025-08-22,Active
+E0233,Employee 233,Human Resources,Senior Analyst,Bengaluru,Male,2023-11-03,Active
+E0234,Employee 234,Technology,Senior Analyst,Hyderabad,Not Disclosed,2025-11-02,Active
+E0235,Employee 235,Finance,Team Lead,Pune,Female,2019-05-02,Active
+E0236,Employee 236,Finance,Associate,Chennai,Not Disclosed,2022-02-17,Active
+E0237,Employee 237,Technology,Manager,Delhi,Male,2025-10-26,Active
+E0238,Employee 238,Human Resources,Manager,Pune,Not Disclosed,2021-06-05,Active
+E0239,Employee 239,Operations,Senior Analyst,Delhi,Not Disclosed,2025-02-21,Active
+E0240,Employee 240,Customer Support,Team Lead,Pune,Not Disclosed,2018-04-17,Active
+E0241,Employee 241,Human Resources,Senior Analyst,Hyderabad,Male,2020-06-14,Active
+E0242,Employee 242,Finance,Senior Analyst,Delhi,Male,2018-11-04,Active
+E0243,Employee 243,Human Resources,Senior Analyst,Chennai,Female,2024-05-11,Active
+E0244,Employee 244,Operations,Senior Analyst,Pune,Female,2020-06-20,Active
+E0245,Employee 245,Operations,Team Lead,Hyderabad,Female,2022-09-22,Active
+E0246,Employee 246,Human Resources,Team Lead,Chennai,Male,2019-11-01,Active
+E0247,Employee 247,Finance,Analyst,Hyderabad,Male,2022-03-07,Active
+E0248,Employee 248,Customer Support,Associate,Hyderabad,Female,2020-03-17,Active
+E0249,Employee 249,Human Resources,Senior Analyst,Chennai,Female,2018-11-20,Active
+E0250,Employee 250,Technology,Analyst,Chennai,Female,2020-03-24,Active
+E0251,Employee 251,Technology,Senior Analyst,Bengaluru,Male,2018-07-20,Active
+E0252,Employee 252,Finance,Manager,Bengaluru,Male,2025-04-26,Active
+E0253,Employee 253,Technology,Manager,Pune,Male,2021-06-25,Active
+E0254,Employee 254,Finance,Manager,Pune,Female,2024-09-27,Active
+E0255,Employee 255,Customer Support,Associate,Pune,Male,2020-05-18,Active
+E0256,Employee 256,Operations,Associate,Bengaluru,Male,2019-05-15,Active
+E0257,Employee 257,Human Resources,Associate,Bengaluru,Male,2020-07-12,Active
+E0258,Employee 258,Operations,Team Lead,Chennai,Male,2024-01-08,Active
+E0259,Employee 259,Technology,Analyst,Delhi,Male,2019-06-04,Active
+E0260,Employee 260,Finance,Associate,Hyderabad,Male,2020-03-23,Active
+E0261,Employee 261,Customer Support,Manager,Delhi,Female,2025-08-01,Active
+E0262,Employee 262,Finance,Manager,Chennai,Not Disclosed,2021-03-14,Active
+E0263,Employee 263,Operations,Senior Analyst,Delhi,Female,2022-04-08,Active
+E0264,Employee 264,Technology,Associate,Pune,Not Disclosed,2025-02-18,Active
+E0265,Employee 265,Operations,Analyst,Hyderabad,Male,2021-12-01,Active
+E0266,Employee 266,Human Resources,Manager,Pune,Female,2023-04-22,Active
+E0267,Employee 267,Operations,Manager,Chennai,Not Disclosed,2023-02-26,Active
+E0268,Employee 268,Human Resources,Team Lead,Delhi,Not Disclosed,2018-07-13,Active
+E0269,Employee 269,Finance,Associate,Hyderabad,Female,2022-12-12,Active
+E0270,Employee 270,Customer Support,Senior Analyst,Bengaluru,Female,2019-10-12,Active
+E0271,Employee 271,Human Resources,Analyst,Pune,Not Disclosed,2023-11-16,Active
+E0272,Employee 272,Customer Support,Team Lead,Delhi,Male,2020-02-07,Active
+E0273,Employee 273,Operations,Senior Analyst,Hyderabad,Not Disclosed,2021-01-13,Active
+E0274,Employee 274,Human Resources,Associate,Bengaluru,Male,2025-05-12,Active
+E0275,Employee 275,Operations,Associate,Hyderabad,Male,2023-05-13,Active
+E0276,Employee 276,Technology,Analyst,Pune,Not Disclosed,2024-06-16,Active
+E0277,Employee 277,Finance,Team Lead,Delhi,Male,2022-02-20,Active
+E0278,Employee 278,Customer Support,Associate,Delhi,Male,2022-06-22,Active
+E0279,Employee 279,Finance,Manager,Pune,Female,2022-08-23,Active
+E0280,Employee 280,Technology,Associate,Hyderabad,Not Disclosed,2023-08-14,Active
+E0281,Employee 281,Finance,Team Lead,Hyderabad,Not Disclosed,2018-02-26,Active
+E0282,Employee 282,Customer Support,Manager,Pune,Female,2018-03-05,Active
+E0283,Employee 283,Operations,Senior Analyst,Hyderabad,Male,2021-11-19,Active
+E0284,Employee 284,Operations,Team Lead,Hyderabad,Male,2020-11-15,Active
+E0285,Employee 285,Operations,Senior Analyst,Pune,Male,2020-09-21,Active
+E0286,Employee 286,Finance,Associate,Bengaluru,Male,2021-02-17,Active
+E0287,Employee 287,Technology,Senior Analyst,Pune,Female,2019-05-20,Active
+E0288,Employee 288,Finance,Associate,Bengaluru,Female,2025-04-15,Active
+E0289,Employee 289,Customer Support,Senior Analyst,Hyderabad,Not Disclosed,2025-02-03,Active
+E0290,Employee 290,Human Resources,Analyst,Bengaluru,Male,2022-05-17,Active
+E0291,Employee 291,Customer Support,Analyst,Bengaluru,Male,2019-04-01,Active
+E0292,Employee 292,Finance,Manager,Bengaluru,Not Disclosed,2023-08-03,Active
+E0293,Employee 293,Operations,Team Lead,Chennai,Male,2022-07-25,Active
+E0294,Employee 294,Technology,Senior Analyst,Delhi,Male,2019-03-15,Active
+E0295,Employee 295,Human Resources,Manager,Chennai,Female,2023-03-25,Active
+E0296,Employee 296,Customer Support,Associate,Delhi,Not Disclosed,2024-09-05,Active
+E0297,Employee 297,Finance,Senior Analyst,Bengaluru,Male,2020-03-17,Active
+E0298,Employee 298,Finance,Analyst,Chennai,Male,2019-05-05,Active
+E0299,Employee 299,Finance,Analyst,Chennai,Not Disclosed,2019-09-05,Active
+E0300,Employee 300,Customer Support,Associate,Delhi,Female,2023-10-02,Active
+E0301,Employee 301,Human Resources,Analyst,Chennai,Male,2022-11-20,Active
+E0302,Employee 302,Operations,Manager,Hyderabad,Not Disclosed,2025-11-10,Active
+E0303,Employee 303,Technology,Team Lead,Hyderabad,Male,2021-11-03,Active
+E0304,Employee 304,Operations,Team Lead,Pune,Male,2020-08-07,Active
+E0305,Employee 305,Finance,Senior Analyst,Hyderabad,Male,2020-06-05,Active
+E0306,Employee 306,Finance,Analyst,Pune,Female,2019-06-09,Active
+E0307,Employee 307,Technology,Associate,Delhi,Male,2021-03-13,Active
+E0308,Employee 308,Human Resources,Analyst,Hyderabad,Not Disclosed,2024-04-24,Active
+E0309,Employee 309,Finance,Team Lead,Chennai,Male,2021-03-16,Active
+E0310,Employee 310,Finance,Associate,Pune,Not Disclosed,2025-01-15,Active
+E0311,Employee 311,Customer Support,Senior Analyst,Delhi,Female,2021-10-10,Active
+E0312,Employee 312,Technology,Manager,Delhi,Female,2025-05-14,Active
+E0313,Employee 313,Customer Support,Senior Analyst,Pune,Male,2022-12-02,Active
+E0314,Employee 314,Technology,Manager,Bengaluru,Male,2018-10-18,Active
+E0315,Employee 315,Finance,Manager,Pune,Not Disclosed,2019-07-09,Active
+E0316,Employee 316,Human Resources,Associate,Pune,Male,2019-03-26,Active
+E0317,Employee 317,Finance,Analyst,Chennai,Not Disclosed,2023-03-13,Active
+E0318,Employee 318,Human Resources,Associate,Bengaluru,Not Disclosed,2018-01-11,Active
+E0319,Employee 319,Technology,Manager,Chennai,Female,2025-03-11,Active
+E0320,Employee 320,Human Resources,Team Lead,Chennai,Not Disclosed,2023-03-27,Active
+E0321,Employee 321,Finance,Manager,Chennai,Male,2023-09-23,Active
+E0322,Employee 322,Human Resources,Associate,Hyderabad,Male,2022-08-22,Active
+E0323,Employee 323,Operations,Senior Analyst,Delhi,Not Disclosed,2024-10-16,Active
+E0324,Employee 324,Finance,Associate,Chennai,Male,2021-12-06,Active
+E0325,Employee 325,Human Resources,Analyst,Delhi,Not Disclosed,2024-03-23,Active
+E0326,Employee 326,Operations,Team Lead,Hyderabad,Male,2021-01-05,Active
+E0327,Employee 327,Technology,Manager,Chennai,Male,2021-07-28,Active
+E0328,Employee 328,Operations,Analyst,Chennai,Male,2020-09-22,Active
+E0329,Employee 329,Technology,Analyst,Pune,Not Disclosed,2024-06-11,Active
+E0330,Employee 330,Human Resources,Senior Analyst,Chennai,Male,2023-11-07,Active
+E0331,Employee 331,Customer Support,Senior Analyst,Bengaluru,Male,2022-09-25,Active
+E0332,Employee 332,Finance,Team Lead,Hyderabad,Male,2021-12-12,Active
+E0333,Employee 333,Human Resources,Associate,Chennai,Not Disclosed,2022-05-18,Active
+E0334,Employee 334,Technology,Analyst,Hyderabad,Female,2024-06-10,Active
+E0335,Employee 335,Operations,Senior Analyst,Pune,Female,2023-08-07,Active
+E0336,Employee 336,Human Resources,Senior Analyst,Bengaluru,Female,2022-09-20,Active
+E0337,Employee 337,Human Resources,Associate,Chennai,Female,2021-04-21,Active
+E0338,Employee 338,Customer Support,Team Lead,Hyderabad,Not Disclosed,2018-02-16,Active
+E0339,Employee 339,Operations,Manager,Bengaluru,Male,2020-01-21,Active
+E0340,Employee 340,Technology,Analyst,Hyderabad,Male,2025-11-10,Active
+E0341,Employee 341,Operations,Manager,Bengaluru,Not Disclosed,2019-11-24,Active
+E0342,Employee 342,Operations,Analyst,Delhi,Male,2020-07-26,Active
+E0343,Employee 343,Technology,Senior Analyst,Delhi,Female,2020-12-10,Active
+E0344,Employee 344,Human Resources,Senior Analyst,Pune,Not Disclosed,2019-06-18,Active
+E0345,Employee 345,Human Resources,Manager,Pune,Male,2025-03-07,Active
+E0346,Employee 346,Operations,Team Lead,Hyderabad,Not Disclosed,2023-03-06,Active
+E0347,Employee 347,Operations,Manager,Bengaluru,Female,2023-05-20,Active
+E0348,Employee 348,Technology,Senior Analyst,Delhi,Male,2024-09-22,Active
+E0349,Employee 349,Operations,Team Lead,Hyderabad,Female,2020-03-01,Active
+E0350,Employee 350,Finance,Team Lead,Hyderabad,Male,2024-04-10,Active
+E0351,Employee 351,Human Resources,Senior Analyst,Bengaluru,Female,2018-05-22,Active
+E0352,Employee 352,Operations,Analyst,Pune,Not Disclosed,2025-05-17,Active
+E0353,Employee 353,Finance,Senior Analyst,Hyderabad,Not Disclosed,2019-11-08,Active
+E0354,Employee 354,Customer Support,Analyst,Pune,Not Disclosed,2020-08-20,Active
+E0355,Employee 355,Finance,Manager,Pune,Not Disclosed,2024-12-26,Active
+E0356,Employee 356,Customer Support,Manager,Delhi,Not Disclosed,2021-11-15,Active
+E0357,Employee 357,Human Resources,Manager,Delhi,Female,2023-02-27,Active
+E0358,Employee 358,Human Resources,Manager,Bengaluru,Female,2021-10-11,Active
+E0359,Employee 359,Human Resources,Analyst,Chennai,Male,2025-02-03,Active
+E0360,Employee 360,Human Resources,Team Lead,Bengaluru,Not Disclosed,2025-01-14,Active
+E0361,Employee 361,Technology,Team Lead,Hyderabad,Not Disclosed,2018-09-01,Active
+E0362,Employee 362,Technology,Analyst,Chennai,Female,2022-01-02,Active
+E0363,Employee 363,Technology,Associate,Chennai,Female,2023-12-03,Active
+E0364,Employee 364,Technology,Team Lead,Bengaluru,Female,2018-05-25,Active
+E0365,Employee 365,Technology,Team Lead,Pune,Male,2023-07-03,Active
+E0366,Employee 366,Human Resources,Senior Analyst,Delhi,Female,2020-11-18,Active
+E0367,Employee 367,Technology,Analyst,Delhi,Female,2020-12-10,Active
+E0368,Employee 368,Technology,Team Lead,Bengaluru,Female,2024-09-15,Active
+E0369,Employee 369,Finance,Analyst,Delhi,Female,2020-05-26,Active
+E0370,Employee 370,Technology,Analyst,Delhi,Female,2018-04-20,Active
+E0371,Employee 371,Operations,Associate,Bengaluru,Not Disclosed,2025-10-02,Active
+E0372,Employee 372,Technology,Manager,Bengaluru,Female,2025-04-05,Active
+E0373,Employee 373,Human Resources,Manager,Hyderabad,Not Disclosed,2022-04-20,Active
+E0374,Employee 374,Finance,Analyst,Chennai,Female,2021-05-14,Active
+E0375,Employee 375,Finance,Manager,Chennai,Not Disclosed,2022-01-06,Active
+E0376,Employee 376,Technology,Senior Analyst,Pune,Not Disclosed,2025-01-11,Active
+E0377,Employee 377,Technology,Senior Analyst,Pune,Female,2024-03-25,Active
+E0378,Employee 378,Human Resources,Analyst,Hyderabad,Not Disclosed,2025-04-05,Active
+E0379,Employee 379,Technology,Team Lead,Pune,Not Disclosed,2018-09-17,Active
+E0380,Employee 380,Customer Support,Senior Analyst,Bengaluru,Male,2024-04-21,Active
+E0381,Employee 381,Operations,Associate,Chennai,Not Disclosed,2025-06-27,Active
+E0382,Employee 382,Customer Support,Team Lead,Chennai,Not Disclosed,2018-05-02,Active
+E0383,Employee 383,Operations,Manager,Bengaluru,Male,2021-10-07,Active
+E0384,Employee 384,Finance,Analyst,Bengaluru,Not Disclosed,2022-01-04,Active
+E0385,Employee 385,Technology,Manager,Bengaluru,Male,2021-12-08,Active
+E0386,Employee 386,Human Resources,Team Lead,Pune,Not Disclosed,2023-05-21,Active
+E0387,Employee 387,Finance,Senior Analyst,Chennai,Male,2022-05-15,Active
+E0388,Employee 388,Operations,Analyst,Hyderabad,Male,2025-06-14,Active
+E0389,Employee 389,Operations,Analyst,Delhi,Male,2021-12-18,Active
+E0390,Employee 390,Human Resources,Analyst,Bengaluru,Male,2024-05-08,Active
+E0391,Employee 391,Technology,Manager,Hyderabad,Male,2021-08-25,Active
+E0392,Employee 392,Technology,Analyst,Hyderabad,Female,2025-08-05,Active
+E0393,Employee 393,Human Resources,Manager,Delhi,Not Disclosed,2025-03-02,Active
+E0394,Employee 394,Operations,Team Lead,Bengaluru,Not Disclosed,2018-01-08,Active
+E0395,Employee 395,Operations,Analyst,Chennai,Male,2020-01-12,Active
+E0396,Employee 396,Operations,Team Lead,Delhi,Female,2025-11-18,Active
+E0397,Employee 397,Human Resources,Associate,Chennai,Not Disclosed,2024-01-09,Active
+E0398,Employee 398,Human Resources,Manager,Pune,Female,2022-01-04,Active
+E0399,Employee 399,Operations,Analyst,Chennai,Not Disclosed,2020-04-09,Active
+E0400,Employee 400,Finance,Associate,Hyderabad,Male,2022-07-15,Active
+E0401,Employee 401,Human Resources,Analyst,Hyderabad,Not Disclosed,2021-12-27,Active
+E0402,Employee 402,Operations,Team Lead,Pune,Male,2018-02-18,Active
+E0403,Employee 403,Technology,Associate,Bengaluru,Female,2018-11-16,Active
+E0404,Employee 404,Technology,Associate,Chennai,Female,2023-10-08,Active
+E0405,Employee 405,Customer Support,Associate,Delhi,Not Disclosed,2025-05-09,Active
+E0406,Employee 406,Human Resources,Senior Analyst,Delhi,Female,2018-03-19,Active
+E0407,Employee 407,Customer Support,Senior Analyst,Bengaluru,Not Disclosed,2024-02-08,Active
+E0408,Employee 408,Human Resources,Manager,Hyderabad,Male,2024-11-25,Active
+E0409,Employee 409,Customer Support,Senior Analyst,Delhi,Female,2019-09-14,Active
+E0410,Employee 410,Customer Support,Manager,Chennai,Not Disclosed,2019-06-13,Active
+E0411,Employee 411,Finance,Senior Analyst,Pune,Male,2018-11-08,Active
+E0412,Employee 412,Finance,Analyst,Chennai,Not Disclosed,2024-07-13,Active
+E0413,Employee 413,Operations,Associate,Delhi,Male,2022-04-05,Active
+E0414,Employee 414,Technology,Team Lead,Hyderabad,Male,2020-12-04,Active
+E0415,Employee 415,Operations,Team Lead,Hyderabad,Male,2018-05-04,Active
+E0416,Employee 416,Customer Support,Team Lead,Pune,Not Disclosed,2019-03-18,Active
+E0417,Employee 417,Human Resources,Associate,Delhi,Male,2024-02-18,Active
+E0418,Employee 418,Operations,Associate,Hyderabad,Male,2023-07-13,Active
+E0419,Employee 419,Operations,Manager,Bengaluru,Not Disclosed,2021-10-13,Active
+E0420,Employee 420,Customer Support,Senior Analyst,Hyderabad,Male,2020-05-05,Active
+E0421,Employee 421,Operations,Senior Analyst,Pune,Male,2020-07-16,Active
+E0422,Employee 422,Operations,Analyst,Pune,Not Disclosed,2023-05-20,Active
+E0423,Employee 423,Customer Support,Analyst,Hyderabad,Female,2025-02-13,Active
+E0424,Employee 424,Finance,Team Lead,Hyderabad,Male,2024-06-27,Active
+E0425,Employee 425,Human Resources,Senior Analyst,Chennai,Not Disclosed,2020-05-07,Active
+E0426,Employee 426,Technology,Team Lead,Hyderabad,Male,2023-03-24,Active
+E0427,Employee 427,Technology,Team Lead,Hyderabad,Male,2021-06-12,Active
+E0428,Employee 428,Operations,Manager,Bengaluru,Not Disclosed,2021-10-25,Active
+E0429,Employee 429,Human Resources,Team Lead,Bengaluru,Male,2018-12-26,Active
+E0430,Employee 430,Finance,Team Lead,Bengaluru,Not Disclosed,2019-07-10,Active
+E0431,Employee 431,Customer Support,Analyst,Pune,Male,2022-11-03,Active
+E0432,Employee 432,Technology,Team Lead,Chennai,Not Disclosed,2025-10-28,Active
+E0433,Employee 433,Technology,Manager,Chennai,Not Disclosed,2018-06-03,Active
+E0434,Employee 434,Operations,Senior Analyst,Bengaluru,Not Disclosed,2021-11-20,Active
+E0435,Employee 435,Operations,Team Lead,Delhi,Female,2024-06-04,Active
+E0436,Employee 436,Finance,Manager,Chennai,Not Disclosed,2021-09-23,Active
+E0437,Employee 437,Human Resources,Senior Analyst,Pune,Male,2021-08-25,Active
+E0438,Employee 438,Human Resources,Associate,Pune,Female,2020-06-10,Active
+E0439,Employee 439,Technology,Analyst,Hyderabad,Male,2019-02-11,Active
+E0440,Employee 440,Technology,Team Lead,Hyderabad,Male,2021-09-04,Active
+E0441,Employee 441,Technology,Associate,Hyderabad,Female,2025-06-26,Active
+E0442,Employee 442,Operations,Associate,Bengaluru,Not Disclosed,2018-06-08,Active
+E0443,Employee 443,Human Resources,Analyst,Hyderabad,Not Disclosed,2020-09-14,Active
+E0444,Employee 444,Technology,Analyst,Bengaluru,Not Disclosed,2021-07-22,Active
+E0445,Employee 445,Technology,Manager,Bengaluru,Male,2024-01-19,Active
+E0446,Employee 446,Technology,Analyst,Bengaluru,Male,2024-01-25,Active
+E0447,Employee 447,Operations,Analyst,Hyderabad,Male,2019-09-07,Active
+E0448,Employee 448,Technology,Team Lead,Chennai,Not Disclosed,2019-05-11,Active
+E0449,Employee 449,Human Resources,Team Lead,Chennai,Female,2024-10-12,Active
+E0450,Employee 450,Finance,Analyst,Hyderabad,Not Disclosed,2025-10-19,Active
+E0451,Employee 451,Operations,Associate,Bengaluru,Male,2020-06-04,Active
+E0452,Employee 452,Customer Support,Analyst,Chennai,Male,2023-12-14,Active
+E0453,Employee 453,Human Resources,Team Lead,Pune,Female,2020-10-16,Active
+E0454,Employee 454,Human Resources,Analyst,Pune,Male,2020-09-05,Active
+E0455,Employee 455,Customer Support,Manager,Delhi,Male,2023-08-01,Active
+E0456,Employee 456,Technology,Team Lead,Chennai,Not Disclosed,2020-04-21,Active
+E0457,Employee 457,Technology,Team Lead,Pune,Not Disclosed,2024-11-27,Active
+E0458,Employee 458,Technology,Associate,Chennai,Female,2025-03-26,Active
+E0459,Employee 459,Customer Support,Senior Analyst,Bengaluru,Not Disclosed,2022-01-10,Active
+E0460,Employee 460,Customer Support,Team Lead,Chennai,Not Disclosed,2025-10-04,Active
+E0461,Employee 461,Human Resources,Manager,Hyderabad,Not Disclosed,2019-05-27,Active
+E0462,Employee 462,Operations,Analyst,Pune,Female,2025-09-24,Active
+E0463,Employee 463,Customer Support,Team Lead,Hyderabad,Male,2022-01-28,Active
+E0464,Employee 464,Operations,Analyst,Bengaluru,Not Disclosed,2025-02-19,Active
+E0465,Employee 465,Finance,Manager,Bengaluru,Female,2024-03-27,Active
+E0466,Employee 466,Customer Support,Senior Analyst,Chennai,Male,2018-10-20,Active
+E0467,Employee 467,Human Resources,Senior Analyst,Hyderabad,Not Disclosed,2020-06-09,Active
+E0468,Employee 468,Human Resources,Team Lead,Delhi,Male,2019-03-28,Active
+E0469,Employee 469,Customer Support,Analyst,Hyderabad,Female,2020-04-25,Active
+E0470,Employee 470,Technology,Manager,Hyderabad,Not Disclosed,2025-03-14,Active
+E0471,Employee 471,Technology,Associate,Pune,Not Disclosed,2025-02-24,Active
+E0472,Employee 472,Finance,Team Lead,Hyderabad,Not Disclosed,2023-08-01,Active
+E0473,Employee 473,Operations,Senior Analyst,Delhi,Not Disclosed,2025-11-13,Active
+E0474,Employee 474,Customer Support,Team Lead,Hyderabad,Male,2024-04-27,Active
+E0475,Employee 475,Finance,Manager,Bengaluru,Not Disclosed,2023-09-28,Active
+E0476,Employee 476,Technology,Associate,Delhi,Female,2023-11-21,Active
+E0477,Employee 477,Technology,Analyst,Pune,Male,2018-02-01,Active
+E0478,Employee 478,Technology,Analyst,Hyderabad,Female,2021-12-28,Active
+E0479,Employee 479,Finance,Senior Analyst,Hyderabad,Female,2019-11-12,Active
+E0480,Employee 480,Customer Support,Senior Analyst,Bengaluru,Male,2018-07-21,Active
+E0481,Employee 481,Operations,Analyst,Pune,Female,2019-01-05,Active
+E0482,Employee 482,Human Resources,Team Lead,Delhi,Female,2021-09-23,Active
+E0483,Employee 483,Finance,Analyst,Pune,Female,2019-07-08,Active
+E0484,Employee 484,Technology,Associate,Delhi,Male,2019-12-12,Active
+E0485,Employee 485,Finance,Analyst,Bengaluru,Female,2020-07-17,Active
+E0486,Employee 486,Human Resources,Analyst,Pune,Male,2018-10-24,Active
+E0487,Employee 487,Customer Support,Manager,Pune,Female,2020-07-03,Active
+E0488,Employee 488,Operations,Manager,Pune,Male,2020-02-14,Active
+E0489,Employee 489,Finance,Senior Analyst,Delhi,Female,2020-04-18,Active
+E0490,Employee 490,Human Resources,Associate,Hyderabad,Female,2022-12-17,Active
+E0491,Employee 491,Human Resources,Team Lead,Hyderabad,Not Disclosed,2021-12-02,Active
+E0492,Employee 492,Customer Support,Associate,Bengaluru,Male,2025-07-21,Active
+E0493,Employee 493,Human Resources,Associate,Hyderabad,Male,2019-09-05,Active
+E0494,Employee 494,Technology,Manager,Bengaluru,Male,2024-06-25,Active
+E0495,Employee 495,Operations,Associate,Delhi,Male,2018-10-07,Active
+E0496,Employee 496,Operations,Manager,Hyderabad,Not Disclosed,2018-07-23,Active
+E0497,Employee 497,Human Resources,Team Lead,Delhi,Not Disclosed,2024-07-18,Active
+E0498,Employee 498,Human Resources,Associate,Hyderabad,Female,2020-05-17,Active
+E0499,Employee 499,Customer Support,Senior Analyst,Pune,Not Disclosed,2020-09-21,Active
+E0500,Employee 500,Operations,Team Lead,Bengaluru,Female,2022-12-08,Active
