@@ -1,6 +1,5 @@
 # Power BI dashboard blueprint
 
-This project package does not include a finished `.pbix` file. Build the report in Power BI Desktop.
 
 ## Page 1 — Workforce overview
 - KPI cards: distinct employee records, exit count, attendance records, present percentage.
