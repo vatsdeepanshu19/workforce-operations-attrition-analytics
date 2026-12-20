@@ -1,5 +1,4 @@
 -- 02_data_quality_checks.sql
--- Run after importing all four CSV files.
 
 -- 1. Row counts
 SELECT 'employees' AS table_name, COUNT(*) AS row_count FROM employees
