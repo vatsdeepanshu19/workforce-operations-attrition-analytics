@@ -1,6 +1,4 @@
-# Suggested Power BI DAX measures
-
-Assume tables are named `employees`, `monthly_workforce`, `employee_exits`, and `attendance`.
+# Power BI DAX measures
 
 ```DAX
 Employee Records = DISTINCTCOUNT(employees[employee_id])
@@ -24,4 +22,3 @@ CALCULATE(
 )
 ```
 
-**Important:** `Active Workforce Records` counts monthly snapshot rows, not distinct people across all months. For a monthly headcount visual, put `snapshot_month` on the axis. Define attrition rate only after agreeing on a consistent denominator and period; this sample project uses synthetic data and an illustrative exit count, not an official HR metric.
