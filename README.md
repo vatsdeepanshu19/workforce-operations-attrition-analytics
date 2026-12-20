@@ -113,7 +113,7 @@ See `docs/findings_and_recommendations.md` for interpretation and limitations.
 
 Add a Power BI bullet only after the report is actually built.
 
-## Suggested GitHub repository description
+## GitHub repository description
 `Workforce analytics case study using synthetic HR data and PostgreSQL: attrition rates, headcount trends, tenure at exit, attendance and data quality validation.`
 
 ## Disclaimer
