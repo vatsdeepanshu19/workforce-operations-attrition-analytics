@@ -1,6 +1,3 @@
--- 03_business_analysis.sql
--- Business analysis queries for PostgreSQL.
--- These are learning queries; understand each one before using it in an interview.
 
 -- 1. Employee count by department
 SELECT department, COUNT(*) AS employee_count
