@@ -1,6 +1,4 @@
 -- 01_create_tables.sql
--- Creates the four tables used in the Workforce Operations & Attrition Analytics project.
--- Run this script in the workforce_analytics database.
 
 DROP TABLE IF EXISTS attendance;
 DROP TABLE IF EXISTS employee_exits;
